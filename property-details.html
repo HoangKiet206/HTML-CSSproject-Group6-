@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Urbanist", sans-serif;
+            --color-page: #141414;
+            --color-surface: #1a1a1a;
+            --color-stroke: #262626;
+            --color-muted: #999999;
+            --color-brand: #703bf7;
+        }
+    </style>
+    <title>Estatein | Property Details</title>
+</head>
+
+<body class="min-h-screen bg-page font-sans text-white">
+    <header class="bg-surface">
+        <div
+            class="relative isolate overflow-hidden border-b border-stroke px-4 pt-10 pr-14 pb-[19px] md:flex md:h-[49px] md:items-center md:justify-center md:px-16 md:py-0 min-[112.5rem]:h-[63px]">
+            <picture class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+                <source media="(min-width: 1800px)" srcset="./images/banner-desktop.png" />
+                <source media="(min-width: 768px)" srcset="./images/banner.png" />
+                <img src="./images/banner-mobile.png" alt="" class="h-full w-full object-cover" />
+            </picture>
+
+            <p class="text-xs leading-[1.5] font-medium md:text-center md:text-sm min-[112.5rem]:text-lg">
+                ✨Discover Your Dream Property with Estatein
+
+                <a href="./properties.html" class="ml-1 underline underline-offset-2">
+                    Learn More
+                </a>
+            </p>
+
+            <button type="button" aria-label="Close announcement"
+                class="absolute top-9 right-4 flex size-[26px] cursor-pointer items-center justify-center rounded-full bg-white/10 p-1 md:top-1/2 md:right-8 md:-translate-y-1/2 min-[112.5rem]:size-8">
+                <img src="./images/close.svg" alt="" class="min-[112.5rem]:scale-[1.333333]" />
+            </button>
+        </div>
+
+        <div
+            class="mx-auto grid h-[68px] max-w-[1920px] grid-cols-[1fr_auto] items-center border-b border-[#211e2f] px-4 md:h-[77px] md:border-stroke md:px-8 lg:grid-cols-[1fr_auto_1fr] xl:px-20 min-[112.5rem]:h-[99px] min-[112.5rem]:px-[162px]">
+            <a href="./index.html" aria-label="Estatein home" class="justify-self-start">
+                <span
+                    class="flex h-7 w-[93.333px] items-center justify-center md:h-[34px] md:w-[113.333px] min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                    <img src="./images/Logo.svg" alt="Estatein"
+                        class="max-w-none shrink-0 scale-[0.583333] md:scale-[0.708333] min-[112.5rem]:scale-100" />
+                </span>
+            </a>
+
+            <nav aria-label="Main navigation" class="hidden lg:block">
+                <ul
+                    class="flex items-center gap-6 text-sm leading-[1.5] font-medium min-[112.5rem]:gap-[30px] min-[112.5rem]:text-lg">
+                    <li>
+                        <a href="./index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="./properties.html" aria-current="page"
+                            class="block rounded-lg border border-stroke bg-page px-[19px] py-[11px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[13px]">
+                            Properties
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./services.html">Services</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <a href="./contact.html"
+                class="hidden justify-self-end rounded-lg border border-stroke bg-page px-[19px] py-[13px] text-sm leading-[1.5] font-medium lg:block min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[15px] min-[112.5rem]:text-lg">
+                Contact Us
+            </a>
+
+            <details class="group relative justify-self-end lg:hidden">
+                <summary aria-label="Navigation menu"
+                    class="grid size-7 cursor-pointer list-none place-items-center [&::-webkit-details-marker]:hidden">
+                    <img src="./images/menu.svg" alt="" class="group-open:hidden" />
+                    <img src="./images/close.svg" alt="" class="hidden group-open:block" />
+                </summary>
+
+                <nav aria-label="Mobile navigation"
+                    class="absolute top-[calc(100%+20px)] right-0 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-stroke bg-surface p-3 shadow-xl">
+                    <ul class="flex flex-col gap-1 text-sm font-medium">
+                        <li>
+                            <a href="./index.html" class="block rounded-lg px-4 py-3">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./about.html" class="block rounded-lg px-4 py-3">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./properties.html" aria-current="page" class="block rounded-lg bg-page px-4 py-3">
+                                Properties
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./services.html" class="block rounded-lg px-4 py-3">
+                                Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./contact.html" class="block rounded-lg px-4 py-3">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section aria-labelledby="property-title"
+            class="mx-auto mt-[60px] w-[calc(100%-32px)] max-w-[1596px] md:mt-20 md:w-[calc(100%-64px)] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[120px] min-[112.5rem]:w-[calc(100%-324px)]">
+
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-5">
+                <h1 id="property-title"
+                    class="w-full text-xl leading-[1.5] font-semibold md:w-auto md:text-2xl min-[112.5rem]:text-[30px]">
+                    Seaside Serenity Villa
+                </h1>
+
+                <p
+                    class="inline-flex items-center gap-1 rounded-md border border-stroke px-[7px] py-2 text-sm leading-[1.5] min-[112.5rem]:gap-1.5 min-[112.5rem]:rounded-lg min-[112.5rem]:px-[9px] min-[112.5rem]:py-2.5 min-[112.5rem]:text-lg">
+
+                    <span aria-hidden="true"
+                        class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                        <img src="./images/icon_location.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.833333] brightness-0 invert min-[112.5rem]:scale-100">
+                    </span>
+
+                    Malibu, California
+                </p>
+
+                <div class="flex items-center gap-2.5 md:ml-auto md:flex-col md:items-start md:gap-0.5">
+                    <p class="text-sm leading-[1.5] text-muted min-[112.5rem]:text-lg">
+                        Price
+                    </p>
+
+                    <p class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                        $1,250,000
+                    </p>
+                </div>
+            </div>
+
+            <div role="group" aria-label="Property gallery"
+                class="mt-5 flex flex-col gap-5 rounded-xl border border-stroke bg-surface p-[19px] md:mt-10 md:p-[39px] min-[112.5rem]:mt-[50px] min-[112.5rem]:gap-[30px] min-[112.5rem]:p-[49px]">
+
+                <div aria-hidden="true"
+                    class="order-2 grid grid-cols-4 gap-2.5 rounded-xl bg-page p-2.5 md:order-1 md:grid-cols-9 min-[112.5rem]:gap-5 min-[112.5rem]:p-5">
+
+                    <img src="./images/villa_swimmingpool.png" alt=""
+                        class="aspect-[144/94] w-full rounded-md object-cover min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/villa.png" alt=""
+                        class="aspect-[144/94] w-full rounded-md object-cover opacity-50 min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img03.png" alt=""
+                        class="aspect-[144/94] w-full rounded-md object-cover min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img04.png" alt=""
+                        class="aspect-[144/94] w-full rounded-md object-cover min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img05.png" alt=""
+                        class="hidden aspect-[144/94] w-full rounded-md object-cover md:block min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img06.png" alt=""
+                        class="hidden aspect-[144/94] w-full rounded-md object-cover md:block min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img07.png" alt=""
+                        class="hidden aspect-[144/94] w-full rounded-md object-cover md:block min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/livingroom.png" alt=""
+                        class="hidden aspect-[144/94] w-full rounded-md object-cover opacity-50 md:block min-[112.5rem]:rounded-[10px]">
+
+                    <img src="./images/mini_img09.png" alt=""
+                        class="hidden aspect-[144/94] w-full rounded-md object-cover md:block min-[112.5rem]:rounded-[10px]">
+                </div>
+
+                <div class="order-1 grid gap-5 md:order-2 md:grid-cols-2 min-[112.5rem]:gap-[30px]">
+
+                    <img src="./images/villa_swimmingpool.png" alt="A modern white villa overlooking a swimming pool"
+                        width="733" height="583"
+                        class="h-[258px] w-full rounded-[10px] object-cover md:h-[300px] lg:h-[400px] xl:h-[507px] min-[112.5rem]:h-[583px]">
+
+                    <img src="./images/livingroom.png" alt="A living room with a sofa, a television and a dining table"
+                        width="733" height="583"
+                        class="hidden h-[258px] w-full rounded-[10px] object-cover md:block md:h-[300px] lg:h-[400px] xl:h-[507px] min-[112.5rem]:h-[583px]">
+                </div>
+
+                <div role="group" aria-label="Gallery controls"
+                    class="order-3 flex w-full items-center justify-between gap-2.5 self-center rounded-full bg-page p-2 md:w-auto min-[112.5rem]:p-2.5">
+
+                    <button type="button" aria-label="Previous property photos"
+                        class="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:size-[58px]">
+
+                        <img src="./images/arrow_left.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.758621] min-[112.5rem]:scale-100">
+                    </button>
+
+                    <div aria-hidden="true" class="flex items-center gap-1">
+                        <span class="h-1 w-3 rounded-full bg-brand min-[112.5rem]:w-5"></span>
+                        <span class="h-1 w-3 rounded-full bg-[#4d4d4d] min-[112.5rem]:w-5"></span>
+                        <span class="h-1 w-3 rounded-full bg-[#4d4d4d] min-[112.5rem]:w-5"></span>
+                        <span class="h-1 w-3 rounded-full bg-[#4d4d4d] min-[112.5rem]:w-5"></span>
+                        <span class="h-1 w-3 rounded-full bg-[#4d4d4d] min-[112.5rem]:w-5"></span>
+                        <span class="h-1 w-3 rounded-full bg-[#4d4d4d] min-[112.5rem]:w-5"></span>
+                    </div>
+
+                    <button type="button" aria-label="Next property photos"
+                        class="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:size-[58px]">
+
+                        <img src="./images/arrow_right.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.758621] min-[112.5rem]:scale-100">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div
+            class="mx-auto mt-5 grid w-[calc(100%-32px)] max-w-[1596px] items-start gap-5 md:w-[calc(100%-64px)] lg:grid-cols-2 xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[30px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[30px]">
+
+            <section aria-labelledby="description-title"
+                class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                <h2 id="description-title"
+                    class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                    Description
+                </h2>
+
+                <p
+                    class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                    Discover your own piece of paradise with the Seaside Serenity Villa.
+                    With an open floor plan, breathtaking ocean views from every room,
+                    and direct access to a pristine sandy beach, this property is the
+                    epitome of coastal living.
+                </p>
+
+                <dl
+                    class="mt-5 grid grid-cols-2 gap-y-5 border-t border-stroke pt-[19px] md:mt-10 md:grid-cols-3 min-[112.5rem]:mt-[50px]">
+
+                    <div class="min-w-0 border-r border-stroke pr-5">
+                        <dt
+                            class="flex items-center gap-1 text-sm leading-[1.5] text-muted min-[112.5rem]:gap-1.5 min-[112.5rem]:text-lg">
+
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/bed.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] brightness-[0.6] min-[112.5rem]:scale-100">
+                            </span>
+                            Bedrooms
+                        </dt>
+
+                        <dd class="mt-2.5 text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            04
+                        </dd>
+                    </div>
+
+                    <div class="min-w-0 pl-5 md:pr-5">
+                        <dt
+                            class="flex items-center gap-1 text-sm leading-[1.5] text-muted min-[112.5rem]:gap-1.5 min-[112.5rem]:text-lg">
+
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/bath.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] brightness-[0.6] min-[112.5rem]:scale-100">
+                            </span>
+                            Bathrooms
+                        </dt>
+
+                        <dd class="mt-2.5 text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            03
+                        </dd>
+                    </div>
+
+                    <div
+                        class="col-span-2 min-w-0 border-t border-stroke pt-[19px] md:col-span-1 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+
+                        <dt
+                            class="flex items-center gap-1 text-sm leading-[1.5] text-muted min-[112.5rem]:gap-1.5 min-[112.5rem]:text-lg">
+
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_area.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                            </span>
+                            Area
+                        </dt>
+
+                        <dd class="mt-2.5 text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            2,500 Square Feet
+                        </dd>
+                    </div>
+                </dl>
+            </section>
+
+            <section aria-labelledby="amenities-title"
+                class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                <h2 id="amenities-title" class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                    Key Features and Amenities
+                </h2>
+
+                <ul
+                    class="mt-5 flex flex-col gap-5 text-sm leading-[1.5] font-medium text-muted md:mt-10 md:text-base min-[112.5rem]:mt-[50px] min-[112.5rem]:gap-[30px] min-[112.5rem]:text-lg">
+
+                    <li
+                        class="flex items-center gap-2.5 border-l border-brand bg-[linear-gradient(90deg,#1a1a1a_0%,transparent_100%)] px-[11px] py-2.5 md:px-[15px] md:py-3.5 min-[112.5rem]:px-5 min-[112.5rem]:py-[18px]">
+
+                        <span aria-hidden="true"
+                            class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                            <img src="./images/icon_lightning.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <p>
+                            Expansive oceanfront terrace for outdoor entertaining
+                        </p>
+                    </li>
+
+                    <li
+                        class="flex items-center gap-2.5 border-l border-brand bg-[linear-gradient(90deg,#1a1a1a_0%,transparent_100%)] px-[11px] py-2.5 md:px-[15px] md:py-3.5 min-[112.5rem]:px-5 min-[112.5rem]:py-[18px]">
+
+                        <span aria-hidden="true"
+                            class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                            <img src="./images/icon_lightning.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <p>
+                            Gourmet kitchen with top-of-the-line appliances
+                        </p>
+                    </li>
+
+                    <li
+                        class="flex items-center gap-2.5 border-l border-brand bg-[linear-gradient(90deg,#1a1a1a_0%,transparent_100%)] px-[11px] py-2.5 md:px-[15px] md:py-3.5 min-[112.5rem]:px-5 min-[112.5rem]:py-[18px]">
+
+                        <span aria-hidden="true"
+                            class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                            <img src="./images/icon_lightning.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <p>
+                            Private beach access for morning strolls and sunset views
+                        </p>
+                    </li>
+
+                    <li
+                        class="flex items-center gap-2.5 border-l border-brand bg-[linear-gradient(90deg,#1a1a1a_0%,transparent_100%)] px-[11px] py-2.5 md:px-[15px] md:py-3.5 min-[112.5rem]:px-5 min-[112.5rem]:py-[18px]">
+
+                        <span aria-hidden="true"
+                            class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                            <img src="./images/icon_lightning.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <p>
+                            Master suite with a spa-inspired bathroom and ocean-facing balcony
+                        </p>
+                    </li>
+
+                    <li
+                        class="flex items-center gap-2.5 border-l border-brand bg-[linear-gradient(90deg,#1a1a1a_0%,transparent_100%)] px-[11px] py-2.5 md:px-[15px] md:py-3.5 min-[112.5rem]:px-5 min-[112.5rem]:py-[18px]">
+
+                        <span aria-hidden="true"
+                            class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                            <img src="./images/icon_lightning.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <p>
+                            Private garage and ample storage space
+                        </p>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <section id="property-contact" aria-labelledby="details-inquiry-title"
+            class="relative mx-auto mt-[50px] grid w-[calc(100%-32px)] max-w-[1596px] items-start gap-10 pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] xl:grid-cols-[413px_minmax(0,1fr)] xl:gap-20 min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:grid-cols-[519px_minmax(0,1fr)] min-[112.5rem]:gap-[100px] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <div class="min-w-0">
+                <h2 id="details-inquiry-title"
+                    class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                    Inquire About Seaside Serenity Villa
+                </h2>
+
+                <p
+                    class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                    Interested in this property? Fill out the form below, and our real
+                    estate experts will get back to you with more details, including
+                    scheduling a viewing and answering any questions you may have.
+                </p>
+            </div>
+
+            <form aria-labelledby="details-inquiry-title"
+                class="min-w-0 rounded-xl border border-stroke p-[19px] text-sm leading-[1.5] text-muted md:p-[39px] min-[112.5rem]:p-[49px] min-[112.5rem]:text-lg">
+
+                <div class="grid grid-cols-1 gap-5 md:grid-cols-2 min-[112.5rem]:gap-[30px]">
+
+                    <div class="min-w-0">
+                        <label for="details-first-name"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            First Name
+                        </label>
+
+                        <input id="details-first-name" name="first-name" type="text" autocomplete="given-name"
+                            placeholder="Enter First Name"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-muted focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="details-last-name"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Last Name
+                        </label>
+
+                        <input id="details-last-name" name="last-name" type="text" autocomplete="family-name"
+                            placeholder="Enter Last Name"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-muted focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="details-email"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Email
+                        </label>
+
+                        <input id="details-email" name="email" type="email" autocomplete="email"
+                            placeholder="Enter your Email"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-muted focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="details-phone"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Phone
+                        </label>
+
+                        <input id="details-phone" name="phone" type="tel" autocomplete="tel"
+                            placeholder="Enter Phone Number"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-muted focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0 md:col-span-2">
+                        <label for="details-selected-property"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Selected Property
+                        </label>
+
+                        <output id="details-selected-property" name="selected-property"
+                            class="flex min-h-[52px] w-full items-center justify-between gap-2.5 rounded-md border border-stroke bg-surface px-[15px] py-3.5 font-medium text-white md:min-h-[53px] min-[112.5rem]:min-h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px] min-[112.5rem]:py-[18px]">
+
+                            <span class="min-w-0">
+                                Seaside Serenity Villa, Malibu California
+                            </span>
+
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_location.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] brightness-0 invert min-[112.5rem]:scale-100">
+                            </span>
+                        </output>
+                    </div>
+
+                    <div class="min-w-0 md:col-span-2">
+                        <label for="details-message"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Message
+                        </label>
+
+                        <textarea id="details-message" name="message" placeholder="Enter your Message here..."
+                            class="block h-[90px] w-full min-w-0 resize-none rounded-md border border-stroke bg-surface p-[15px] text-white placeholder:text-muted focus:border-brand focus:outline-none md:h-[122px] min-[112.5rem]:h-[170px] min-[112.5rem]:rounded-lg min-[112.5rem]:p-[19px]"></textarea>
+                    </div>
+                </div>
+
+                <div
+                    class="mt-[30px] flex flex-col gap-5 md:flex-row md:items-center md:justify-between min-[112.5rem]:mt-[50px]">
+
+                    <div class="flex min-w-0 items-start gap-1.5 min-[112.5rem]:gap-2.5">
+
+                        <span class="relative flex size-6 shrink-0 min-[112.5rem]:size-7">
+                            <input id="details-terms" name="terms" type="checkbox" aria-labelledby="details-terms-label"
+                                class="peer size-full cursor-pointer appearance-none rounded border border-stroke bg-surface checked:border-brand checked:bg-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+
+                            <span aria-hidden="true"
+                                class="pointer-events-none absolute top-1 left-2 hidden h-3 w-1.5 rotate-45 border-r-2 border-b-2 border-white peer-checked:block min-[112.5rem]:top-[5px] min-[112.5rem]:left-2.5"></span>
+                        </span>
+
+                        <p id="details-terms-label">
+                            <label for="details-terms" class="cursor-pointer">
+                                I agree with
+                            </label>
+
+                            <button type="button" class="cursor-pointer underline underline-offset-2">
+                                Terms of Use
+                            </button>
+
+                            and
+
+                            <button type="button" class="cursor-pointer underline underline-offset-2">
+                                Privacy Policy
+                            </button>
+                        </p>
+                    </div>
+
+                    <button type="button"
+                        class="inline-flex h-[52px] w-full shrink-0 cursor-pointer items-center justify-center rounded-md bg-brand px-5 font-medium text-white transition-colors hover:bg-brand/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:h-[53px] md:w-[191px] min-[112.5rem]:h-[63px] min-[112.5rem]:w-[249px] min-[112.5rem]:rounded-lg">
+                        Send Your Message
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="property-pricing" aria-labelledby="pricing-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <h2 id="pricing-title"
+                class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                Comprehensive Pricing Details
+            </h2>
+
+            <p
+                class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:max-w-[1080px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1296px] min-[112.5rem]:text-lg">
+                At Estatein, transparency is key. We want you to have a clear
+                understanding of all costs associated with your property investment.
+                Below, we break down the pricing for Seaside Serenity Villa to help
+                you make an informed decision.
+            </p>
+
+            <div
+                class="mt-10 rounded-xl border border-stroke bg-surface p-[19px] md:mt-[60px] md:flex md:items-center md:gap-5 md:px-[39px] min-[112.5rem]:mt-20 min-[112.5rem]:px-[49px] min-[112.5rem]:py-[29px]">
+
+                <p
+                    class="border-b border-stroke pb-2.5 text-lg leading-[1.5] font-semibold md:shrink-0 md:border-r md:border-b-0 md:pr-5 md:pb-0 md:text-xl min-[112.5rem]:text-2xl">
+                    Note
+                </p>
+
+                <p class="mt-5 text-sm leading-[1.5] text-muted md:mt-0 min-[112.5rem]:text-lg">
+                    The figures provided above are estimates and may vary depending
+                    on the property, location, and individual circumstances.
+                </p>
+            </div>
+
+            <div
+                class="mt-[30px] grid items-start gap-5 md:mt-10 lg:grid-cols-[180px_minmax(0,1fr)] lg:gap-[60px] min-[112.5rem]:mt-[50px] min-[112.5rem]:grid-cols-[214px_minmax(0,1fr)]">
+
+                <dl>
+                    <dt class="text-sm leading-[1.5] text-muted min-[112.5rem]:text-lg">
+                        Listing Price
+                    </dt>
+
+                    <dd
+                        class="mt-0.5 text-[28px] leading-[1.5] font-semibold md:text-[30px] min-[112.5rem]:text-[40px]">
+                        $1,250,000
+                    </dd>
+                </dl>
+
+                <div
+                    class="min-w-0 space-y-5 text-sm leading-[1.5] text-muted md:space-y-10 min-[112.5rem]:space-y-[50px] min-[112.5rem]:text-lg">
+
+                    <section aria-labelledby="additional-fees-title"
+                        class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 id="additional-fees-title"
+                                class="min-w-0 text-lg leading-[1.5] font-semibold text-white md:text-xl min-[112.5rem]:text-2xl">
+                                Additional Fees
+                            </h3>
+
+                            <button type="button"
+                                class="min-h-[49px] shrink-0 cursor-pointer rounded-lg border border-stroke bg-surface px-[19px] py-[13px] text-sm leading-[1.5] font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                                Learn More
+                            </button>
+                        </div>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Property Transfer Tax</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$25,000</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Based on the sale price and local regulations
+                                    </span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Legal Fees</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$3,000</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Approximate cost for legal services, including title transfer
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Home Inspection</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$500</span>
+                                    <span
+                                        class="min-w-0 rounded-full border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Recommended for due diligence
+                                    </span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Property Insurance</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$1,200</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Annual cost for comprehensive property insurance
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+
+                        <dl
+                            class="mt-5 border-t border-stroke pt-5 md:mt-[30px] md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+                            <div class="min-w-0">
+                                <dt>Mortgage Fees</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">Varies</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        If applicable, consult with your lender for specific details.
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <section aria-labelledby="monthly-costs-title"
+                        class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 id="monthly-costs-title"
+                                class="min-w-0 text-lg leading-[1.5] font-semibold text-white md:text-xl min-[112.5rem]:text-2xl">
+                                Monthly Costs
+                            </h3>
+
+                            <button type="button"
+                                class="min-h-[49px] shrink-0 cursor-pointer rounded-lg border border-stroke bg-surface px-[19px] py-[13px] text-sm leading-[1.5] font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                                Learn More
+                            </button>
+                        </div>
+
+                        <dl
+                            class="mt-5 border-t border-stroke pt-5 md:mt-[30px] md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+                            <div class="min-w-0">
+                                <dt>Property Taxes</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$1,250</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Approximate monthly property tax based on the sale price and local rates
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+
+                        <dl
+                            class="mt-5 border-t border-stroke pt-5 md:mt-[30px] md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+                            <div class="min-w-0">
+                                <dt>Homeowners' Association Fee</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$300</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Monthly fee for common area maintenance and security
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <section aria-labelledby="initial-costs-title"
+                        class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 id="initial-costs-title"
+                                class="min-w-0 text-lg leading-[1.5] font-semibold text-white md:text-xl min-[112.5rem]:text-2xl">
+                                Total Initial Costs
+                            </h3>
+
+                            <button type="button"
+                                class="min-h-[49px] shrink-0 cursor-pointer rounded-lg border border-stroke bg-surface px-[19px] py-[13px] text-sm leading-[1.5] font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                                Learn More
+                            </button>
+                        </div>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Listing Price</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$1,250,000</span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Additional Fees</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$29,700</span>
+                                    <span
+                                        class="min-w-0 rounded-md border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:rounded-full min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Property transfer tax, legal fees, inspection, insurance
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Down Payment</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$250,000</span>
+                                    <span
+                                        class="min-w-0 rounded-full border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        20%
+                                    </span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Mortgage Amount</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$1,000,000</span>
+                                    <span
+                                        class="min-w-0 rounded-full border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        If applicable
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    <section aria-labelledby="monthly-expenses-title"
+                        class="min-w-0 rounded-xl border border-stroke p-[19px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 id="monthly-expenses-title"
+                                class="min-w-0 text-lg leading-[1.5] font-semibold text-white md:text-xl min-[112.5rem]:text-2xl">
+                                Monthly Expenses
+                            </h3>
+
+                            <button type="button"
+                                class="min-h-[49px] shrink-0 cursor-pointer rounded-lg border border-stroke bg-surface px-[19px] py-[13px] text-sm leading-[1.5] font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                                Learn More
+                            </button>
+                        </div>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Property Taxes</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$1,250</span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Homeowners' Association Fee</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$300</span>
+                                </dd>
+                            </div>
+                        </dl>
+
+                        <dl
+                            class="mt-5 grid gap-5 border-t border-stroke pt-5 md:mt-[30px] md:grid-cols-2 md:gap-0 md:pt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:pt-10">
+
+                            <div class="min-w-0 md:pr-5">
+                                <dt>Mortgage Payment</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-2.5 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="min-w-0">
+                                        Varies based on terms and interest rate
+                                    </span>
+                                    <span
+                                        class="hidden min-w-0 shrink-0 rounded-full border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted md:inline md:px-2 min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        If applicable
+                                    </span>
+                                </dd>
+                            </div>
+
+                            <div class="min-w-0 border-t border-stroke pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+                                <dt>Property Insurance</dt>
+                                <dd
+                                    class="mt-2.5 flex items-center gap-3 text-lg leading-[1.5] font-medium text-white md:gap-4 md:text-xl min-[112.5rem]:gap-5 min-[112.5rem]:text-2xl">
+                                    <span class="shrink-0">$100</span>
+                                    <span
+                                        class="min-w-0 rounded-full border border-stroke bg-surface px-3 py-1 text-sm leading-[1.5] font-normal text-muted min-[112.5rem]:px-3.5 min-[112.5rem]:py-1.5 min-[112.5rem]:text-lg">
+                                        Approximate monthly cost
+                                    </span>
+                                </dd>
+                            </div>
+                        </dl>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs" aria-labelledby="faqs-heading"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10 [&_button]:cursor-pointer">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100" />
+            </span>
+
+            <div class="flex items-end justify-between gap-6">
+                <div class="min-w-0 flex-1 md:max-w-[1200px]">
+                    <h2 id="faqs-heading"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Frequently Asked Questions
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Find answers to common questions about Estatein's services, property listings,
+                        and the real estate process. We're here to provide clarity and assist you
+                        every step of the way.
+                    </p>
+                </div>
+
+                <button type="button"
+                    class="hidden min-h-[49px] shrink-0 items-center justify-center rounded-[10px] border border-stroke bg-surface px-[19px] text-sm leading-[1.5] font-medium md:inline-flex min-[112.5rem]:min-h-[63px] min-[112.5rem]:px-[23px] min-[112.5rem]:text-lg">
+                    View All FAQ's
+                </button>
+            </div>
+
+            <div
+                class="mt-10 grid gap-5 md:mt-[60px] md:grid-cols-2 lg:grid-cols-3 min-[112.5rem]:mt-20 min-[112.5rem]:gap-[30px]">
+
+                <article
+                    class="flex min-w-0 flex-col rounded-xl border border-stroke p-[29px] md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                    <h3
+                        class="text-lg leading-[1.5] font-semibold md:min-h-[60px] md:text-xl min-[112.5rem]:min-h-[72px] min-[112.5rem]:text-2xl">
+                        How do I search for properties on Estatein?
+                    </h3>
+
+                    <p
+                        class="mt-5 text-sm leading-[1.5] text-muted md:mt-6 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Learn how to use our user-friendly search tools to find properties
+                        that match your criteria.
+                    </p>
+
+                    <div class="mt-auto pt-5 md:pt-6 min-[112.5rem]:pt-[30px]">
+                        <button type="button"
+                            class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg border border-stroke bg-surface px-[19px] text-sm leading-[1.5] font-medium md:w-auto min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:text-lg">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+
+                <article
+                    class="hidden min-w-0 flex-col rounded-xl border border-stroke p-[29px] md:flex md:p-[39px] min-[112.5rem]:p-[49px]">
+
+                    <h3
+                        class="text-lg leading-[1.5] font-semibold md:min-h-[60px] md:text-xl min-[112.5rem]:min-h-[72px] min-[112.5rem]:text-2xl">
+                        What documents do I need to sell my property through Estatein?
+                    </h3>
+
+                    <p
+                        class="mt-5 text-sm leading-[1.5] text-muted md:mt-6 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Find out about the necessary documentation for listing your property with us.
+                    </p>
+
+                    <div class="mt-auto pt-5 md:pt-6 min-[112.5rem]:pt-[30px]">
+                        <button type="button"
+                            class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg border border-stroke bg-surface px-[19px] text-sm leading-[1.5] font-medium md:w-auto min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:text-lg">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+
+                <article
+                    class="hidden min-w-0 flex-col rounded-xl border border-stroke p-[29px] md:p-[39px] lg:flex min-[112.5rem]:p-[49px]">
+
+                    <h3
+                        class="text-lg leading-[1.5] font-semibold md:min-h-[60px] md:text-xl min-[112.5rem]:min-h-[72px] min-[112.5rem]:text-2xl">
+                        How can I contact an Estatein agent?
+                    </h3>
+
+                    <p
+                        class="mt-5 text-sm leading-[1.5] text-muted md:mt-6 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Discover the different ways you can get in touch with our experienced agents.
+                    </p>
+
+                    <div class="mt-auto pt-5 md:pt-6 min-[112.5rem]:pt-[30px]">
+                        <button type="button"
+                            class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg border border-stroke bg-surface px-[19px] text-sm leading-[1.5] font-medium md:w-auto min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:text-lg">
+                            Read More
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div
+                class="mt-[30px] flex items-center gap-2.5 border-t border-stroke pt-[15px] md:mt-10 md:pt-[19px] min-[112.5rem]:mt-[50px]">
+
+                <button type="button"
+                    class="order-1 inline-flex min-h-[49px] min-w-0 items-center justify-center rounded-lg border border-stroke bg-surface px-[19px] text-center text-sm leading-[1.5] font-medium md:hidden">
+                    View All FAQ's
+                </button>
+
+                <p
+                    class="order-3 shrink-0 text-sm leading-[1.5] text-muted md:order-1 md:mr-auto min-[112.5rem]:text-lg">
+                    <span class="text-white">01</span> of 10
+                </p>
+
+                <button type="button" aria-label="Previous questions"
+                    class="order-2 ml-auto flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-full md:ml-0 md:size-11 min-[112.5rem]:size-[58px]">
+                    <img src="./images/arrow_left.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.62069] md:scale-[0.758621] min-[112.5rem]:scale-100" />
+                </button>
+
+                <button type="button" aria-label="Next questions"
+                    class="order-4 flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-full md:order-3 md:size-11 min-[112.5rem]:size-[58px]">
+                    <img src="./images/arrow_right.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.62069] md:scale-[0.758621] min-[112.5rem]:scale-100" />
+                </button>
+            </div>
+        </section>
+
+        <section aria-labelledby="journey-heading"
+            class="relative isolate mt-20 overflow-hidden border-y border-stroke md:mt-[90px] min-[112.5rem]:mt-[100px]">
+
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+
+                <span
+                    class="absolute top-0 left-0 flex h-[200px] w-[355px] -scale-y-100 items-center justify-center md:h-[246.4px] md:w-[436.8px] lg:top-auto lg:bottom-0 lg:h-[308px] lg:w-[546px] lg:scale-y-100">
+                    <img src="./images/filter_left.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.65] md:scale-[0.8] lg:scale-100" />
+                </span>
+
+                <span
+                    class="absolute right-0 bottom-0 flex h-[172.12px] w-[329.16px] items-center justify-center md:h-[264.8px] md:w-[506.4px] lg:h-[331px] lg:w-[633px]">
+                    <img src="./images/filter_right.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.52] md:scale-[0.8] lg:scale-100" />
+                </span>
+            </div>
+
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[30px] py-[50px] md:w-[calc(100%-64px)] md:py-[60px] lg:flex-row lg:items-center lg:justify-between lg:gap-[150px] xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[250px] min-[112.5rem]:py-[100px]">
+
+                <div class="min-w-0 flex-1">
+                    <h2 id="journey-heading"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Start Your Real Estate Journey Today
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Your dream property is just a click away. Whether you're looking for a new home,
+                        a strategic investment, or expert real estate advice, Estatein is here to assist
+                        you every step of the way. Take the first step towards your real estate goals
+                        and explore our available properties or get in touch with our team for
+                        personalized assistance.
+                    </p>
+                </div>
+
+                <a href="./properties.html"
+                    class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg bg-brand px-5 text-center text-sm leading-[1.5] font-medium lg:w-auto lg:shrink-0 min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-6 min-[112.5rem]:text-lg">
+                    Explore Properties
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-page">
+        <div
+            class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[50px] py-[50px] md:w-[calc(100%-64px)] md:py-20 lg:flex-row lg:items-start lg:justify-between lg:gap-12 xl:w-[calc(100%-160px)] xl:gap-20 min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[150px] min-[112.5rem]:py-[100px]">
+
+            <div
+                class="w-full md:max-w-[423px] lg:w-[240px] lg:max-w-none lg:shrink-0 xl:w-[305px] min-[112.5rem]:w-[423px]">
+
+                <a href="./index.html" aria-label="Estatein home" class="inline-block align-top">
+                    <span
+                        class="flex h-[34px] w-[113.333px] items-center justify-center min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                        <img src="./images/Logo.svg" alt="Estatein"
+                            class="max-w-none shrink-0 scale-[0.708333] min-[112.5rem]:scale-100" />
+                    </span>
+                </a>
+
+                <div role="group" aria-label="Email subscription"
+                    class="mt-[30px] flex min-h-[52px] items-center gap-1.5 rounded-lg border border-stroke bg-page px-5 focus-within:border-brand min-[112.5rem]:min-h-[66px] min-[112.5rem]:gap-2.5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-6">
+
+                    <span aria-hidden="true"
+                        class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                        <img src="./images/icon_mail.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100" />
+                    </span>
+
+                    <label for="footer-email" class="sr-only">
+                        Your email address
+                    </label>
+
+                    <input id="footer-email" name="email" type="email" autocomplete="email"
+                        placeholder="Enter Your Email"
+                        class="min-w-0 flex-1 bg-transparent text-sm leading-[1.5] text-white placeholder:text-muted focus:outline-none min-[112.5rem]:text-lg" />
+
+                    <button type="button" aria-label="Subscribe by email"
+                        class="flex size-6 shrink-0 cursor-pointer items-center justify-center rounded min-[112.5rem]:size-[30px]">
+                        <img src="./images/icon_send.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.8] min-[112.5rem]:scale-100" />
+                    </button>
+                </div>
+            </div>
+
+            <nav aria-label="Footer navigation"
+                class="grid min-w-0 grid-cols-2 text-sm leading-[1.5] font-medium md:text-base md:leading-6 lg:flex lg:max-w-[978px] lg:flex-1 lg:justify-between lg:gap-6 min-[112.5rem]:text-lg">
+
+                <div class="flex min-w-0 flex-col gap-5 lg:contents">
+
+                    <div class="min-w-0 border-r border-stroke pr-5 lg:contents">
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-1 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./index.html">Home</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./index.html#hero-title">Hero Section</a></li>
+                                <li><a href="./index.html#home-features">Features</a></li>
+                                <li><a href="./index.html#featured-properties">Properties</a></li>
+                                <li><a href="./index.html#testimonials">Testimonials</a></li>
+                                <li><a href="./index.html#faqs">FAQ's</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex min-w-0 flex-col gap-5 border-r border-stroke pr-5 lg:contents">
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-3 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./properties.html">Properties</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./properties.html#portfolio">Portfolio</a></li>
+                                <li><a href="./properties.html#categories">Categories</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-5 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./contact.html">Contact Us</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./contact.html#contact-form">Contact Form</a></li>
+                                <li><a href="./contact.html#our-offices">Our Offices</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex min-w-0 flex-col gap-5 pl-5 lg:contents">
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-2 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./about.html">About Us</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./about.html#our-story">Our Story</a></li>
+                            <li><a href="./about.html#our-works">Our Works</a></li>
+                            <li><a href="./about.html#how-it-works">How It Works</a></li>
+                            <li><a href="./about.html#our-team">Our Team</a></li>
+                            <li><a href="./about.html#our-clients">Our Clients</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-4 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./services.html">Services</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./services.html#valuation-mastery">Valuation Mastery</a></li>
+                            <li><a href="./services.html#strategic-marketing">Strategic Marketing</a></li>
+                            <li><a href="./services.html#negotiation-wizardry">Negotiation Wizardry</a></li>
+                            <li><a href="./services.html#closing-success">Closing Success</a></li>
+                            <li><a href="./services.html#property-management">Property Management</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="bg-surface">
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col items-center gap-5 py-5 text-sm leading-[1.5] font-medium md:w-[calc(100%-64px)] md:flex-row md:justify-between md:py-4 xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:text-lg">
+
+                <div
+                    class="order-2 flex flex-col items-center gap-2.5 text-center md:order-1 md:flex-row md:gap-5 min-[112.5rem]:gap-[38px]">
+                    <p>&copy;2023 Estatein. All Rights Reserved.</p>
+
+                    <button type="button" class="cursor-pointer">
+                        Terms &amp; Conditions
+                    </button>
+                </div>
+
+                <nav aria-label="Social media"
+                    class="relative order-1 grid h-[72px] w-[238px] shrink-0 grid-cols-4 gap-2.5 py-2.5 md:order-2">
+
+                    <img src="./images/Social Icon.svg" alt=""
+                        class="pointer-events-none absolute inset-0 max-w-none" />
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

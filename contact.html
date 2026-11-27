@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Urbanist", sans-serif;
+            --color-page: #141414;
+            --color-surface: #1a1a1a;
+            --color-stroke: #262626;
+            --color-muted: #999999;
+            --color-brand: #703bf7;
+        }
+    </style>
+    <title>Estatein | Contact Us</title>
+</head>
+
+<body class="min-h-screen bg-page font-sans text-white">
+    <header class="bg-surface">
+        <div
+            class="relative isolate overflow-hidden border-b border-stroke px-4 pt-10 pr-14 pb-[19px] md:flex md:h-[49px] md:items-center md:justify-center md:px-16 md:py-0 min-[112.5rem]:h-[63px]">
+            <picture class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+                <source media="(min-width: 1800px)" srcset="./images/banner-desktop.png" />
+                <source media="(min-width: 768px)" srcset="./images/banner.png" />
+                <img src="./images/banner-mobile.png" alt="" class="h-full w-full object-cover" />
+            </picture>
+
+            <p class="text-xs leading-[1.5] font-medium md:text-center md:text-sm min-[112.5rem]:text-lg">
+                ✨Discover Your Dream Property with Estatein
+
+                <a href="./properties.html" class="ml-1 underline underline-offset-2">
+                    Learn More
+                </a>
+            </p>
+
+            <button type="button" aria-label="Close announcement"
+                class="absolute top-9 right-4 flex size-[26px] cursor-pointer items-center justify-center rounded-full bg-white/10 p-1 md:top-1/2 md:right-8 md:-translate-y-1/2 min-[112.5rem]:size-8">
+                <img src="./images/close.svg" alt="" class="min-[112.5rem]:scale-[1.333333]" />
+            </button>
+        </div>
+
+        <div
+            class="mx-auto grid h-[68px] max-w-[1920px] grid-cols-[1fr_auto] items-center border-b border-[#211e2f] px-4 md:h-[77px] md:border-stroke md:px-8 lg:grid-cols-[1fr_auto_1fr] xl:px-20 min-[112.5rem]:h-[99px] min-[112.5rem]:px-[162px]">
+            <a href="./index.html" aria-label="Estatein home" class="justify-self-start">
+                <span
+                    class="flex h-7 w-[93.333px] items-center justify-center md:h-[34px] md:w-[113.333px] min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                    <img src="./images/Logo.svg" alt="Estatein"
+                        class="max-w-none shrink-0 scale-[0.583333] md:scale-[0.708333] min-[112.5rem]:scale-100" />
+                </span>
+            </a>
+
+            <nav aria-label="Main navigation" class="hidden lg:block">
+                <ul
+                    class="flex items-center gap-6 text-sm leading-[1.5] font-medium min-[112.5rem]:gap-[30px] min-[112.5rem]:text-lg">
+                    <li>
+                        <a href="./index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="./properties.html">Properties</a>
+                    </li>
+
+                    <li>
+                        <a href="./services.html">Services</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <a href="./contact.html" aria-current="page"
+                class="hidden justify-self-end rounded-lg border border-brand bg-brand px-[19px] py-[13px] text-sm leading-[1.5] font-medium lg:block min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[15px] min-[112.5rem]:text-lg">
+                Contact Us
+            </a>
+
+            <details class="group relative justify-self-end lg:hidden">
+                <summary aria-label="Navigation menu"
+                    class="grid size-7 cursor-pointer list-none place-items-center [&::-webkit-details-marker]:hidden">
+                    <img src="./images/menu.svg" alt="" class="group-open:hidden" />
+                    <img src="./images/close.svg" alt="" class="hidden group-open:block" />
+                </summary>
+
+                <nav aria-label="Mobile navigation"
+                    class="absolute top-[calc(100%+20px)] right-0 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-stroke bg-surface p-3 shadow-xl">
+                    <ul class="flex flex-col gap-1 text-sm font-medium">
+                        <li>
+                            <a href="./index.html" class="block rounded-lg px-4 py-3">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./about.html" class="block rounded-lg px-4 py-3">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./properties.html" class="block rounded-lg px-4 py-3">
+                                Properties
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./services.html" class="block rounded-lg px-4 py-3">
+                                Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./contact.html" aria-current="page" class="block rounded-lg bg-brand px-4 py-3">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section aria-labelledby="contact-hero-title"
+            class="border-b border-stroke bg-[linear-gradient(95.93deg,#262626_-26.82%,transparent_40.46%)] md:bg-[linear-gradient(110deg,#262626_-26.82%,transparent_40.46%)] min-[112.5rem]:bg-[linear-gradient(113deg,#262626_-26.82%,transparent_40.46%)]">
+
+            <div
+                class="mx-auto w-[calc(100%-32px)] max-w-[1596px] py-[50px] md:w-[calc(100%-64px)] md:py-[100px] xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-[150px]">
+                <h1 id="contact-hero-title"
+                    class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                    Get in Touch with Estatein
+                </h1>
+
+                <p
+                    class="mt-2.5 text-sm leading-[1.5] font-medium text-muted md:max-w-[1150px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1358px] min-[112.5rem]:text-lg">
+                    Welcome to Estatein's Contact Us page. We're here to assist you with any inquiries, requests, or
+                    feedback you may have.<span class="hidden md:inline"> Whether you're looking to buy or sell a
+                        property, explore investment opportunities, or simply want to connect, we're just a message
+                        away. Reach out to us, and let's start a conversation.</span>
+                </p>
+            </div>
+        </section>
+
+        <div role="group" aria-label="Contact information"
+            class="mx-auto grid max-w-[1920px] grid-cols-2 gap-2.5 border border-stroke p-[9px] text-center text-sm leading-[1.5] font-medium shadow-[0_0_0_4px_#191919] md:text-base lg:grid-cols-4 min-[112.5rem]:gap-5 min-[112.5rem]:p-[19px] min-[112.5rem]:text-xl min-[112.5rem]:shadow-[0_0_0_10px_#191919]">
+
+            <a href="mailto:info@estatein.com"
+                class="relative flex min-w-0 flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_contact_mail.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <span>info@estatein.com</span>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <a href="tel:+11234567890"
+                class="relative flex min-w-0 flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_contact_phone.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <span>+1 (123) 456-7890</span>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <a href="#our-offices"
+                class="relative flex min-w-0 flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_contact_location.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <span>Main Headquarters</span>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <div
+                class="relative flex min-w-0 flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_contact_social.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 min-[112.5rem]:gap-x-5">
+                    <button type="button"
+                        class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                        Instagram
+                    </button>
+
+                    <button type="button"
+                        class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                        LinkedIn
+                    </button>
+
+                    <button type="button"
+                        class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                        Facebook
+                    </button>
+                </div>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </div>
+        </div>
+
+        <section id="contact-form" aria-labelledby="contact-form-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <h2 id="contact-form-title"
+                class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                Let's Connect
+            </h2>
+
+            <p
+                class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:max-w-[1030px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1296px] min-[112.5rem]:text-lg">
+                We're excited to connect with you and learn more about your real estate goals. Use the form below to get
+                in touch with Estatein.<span class="hidden md:inline"> Whether you're a prospective client, partner, or
+                    simply curious about our services, we're here to answer your questions and provide the assistance
+                    you need.</span>
+            </p>
+
+            <form aria-labelledby="contact-form-title"
+                class="mt-10 rounded-xl border border-stroke p-[19px] text-sm leading-[1.5] font-medium text-muted md:mt-[60px] md:p-[49px] xl:p-[79px] min-[112.5rem]:mt-20 min-[112.5rem]:p-[99px] min-[112.5rem]:text-lg">
+
+                <div
+                    class="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-[30px] xl:grid-cols-3 min-[112.5rem]:gap-[50px]">
+
+                    <div class="min-w-0">
+                        <label for="contact-first-name"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            First Name
+                        </label>
+
+                        <input id="contact-first-name" name="first-name" type="text" autocomplete="given-name"
+                            placeholder="Enter First Name"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="contact-last-name"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Last Name
+                        </label>
+
+                        <input id="contact-last-name" name="last-name" type="text" autocomplete="family-name"
+                            placeholder="Enter Last Name"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="contact-email"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Email
+                        </label>
+
+                        <input id="contact-email" name="email" type="email" autocomplete="email"
+                            placeholder="Enter your Email"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="contact-phone"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Phone
+                        </label>
+
+                        <input id="contact-phone" name="phone" type="tel" autocomplete="tel"
+                            placeholder="Enter Phone Number"
+                            class="h-[52px] w-full min-w-0 rounded-md border border-stroke bg-surface px-[15px] text-white placeholder:text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:px-[19px]">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="contact-inquiry-type"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Inquiry Type
+                        </label>
+
+                        <div class="relative">
+                            <select id="contact-inquiry-type" name="inquiry-type"
+                                class="h-[52px] w-full min-w-0 cursor-pointer appearance-none rounded-md border border-stroke bg-surface pr-11 pl-[15px] text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:pr-14 min-[112.5rem]:pl-[19px]">
+                                <option value="" selected>Select Inquiry Type</option>
+                            </select>
+
+                            <img src="./images/Vector 335.svg" alt=""
+                                class="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 min-[112.5rem]:right-5">
+                        </div>
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="contact-heard-about"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            How Did You Hear About Us?
+                        </label>
+
+                        <div class="relative">
+                            <select id="contact-heard-about" name="heard-about"
+                                class="h-[52px] w-full min-w-0 cursor-pointer appearance-none rounded-md border border-stroke bg-surface pr-11 pl-[15px] text-[#666666] focus:border-brand focus:outline-none md:h-[53px] min-[112.5rem]:h-[66px] min-[112.5rem]:rounded-lg min-[112.5rem]:pr-14 min-[112.5rem]:pl-[19px]">
+                                <option value="" selected>Select</option>
+                            </select>
+
+                            <img src="./images/Vector 335.svg" alt=""
+                                class="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 min-[112.5rem]:right-5">
+                        </div>
+                    </div>
+
+                    <div class="min-w-0 md:col-span-2 xl:col-span-3">
+                        <label for="contact-message"
+                            class="mb-2.5 block text-base leading-[1.5] font-semibold text-white md:mb-3.5 min-[112.5rem]:mb-5 min-[112.5rem]:text-xl">
+                            Message
+                        </label>
+
+                        <textarea id="contact-message" name="message" placeholder="Enter your Message here..."
+                            class="block h-[90px] w-full min-w-0 resize-none rounded-md border border-stroke bg-surface p-[15px] text-white placeholder:text-[#666666] focus:border-brand focus:outline-none md:h-[122px] min-[112.5rem]:h-[170px] min-[112.5rem]:rounded-lg min-[112.5rem]:p-[19px]"></textarea>
+                    </div>
+                </div>
+
+                <div
+                    class="mt-[30px] flex flex-col gap-5 md:flex-row md:items-center md:justify-between min-[112.5rem]:mt-[50px]">
+                    <div class="flex min-w-0 items-start gap-1.5 min-[112.5rem]:gap-2.5">
+                        <span class="relative flex size-6 shrink-0 min-[112.5rem]:size-7">
+                            <input id="contact-terms" name="terms" type="checkbox" aria-labelledby="contact-terms-label"
+                                class="peer size-full cursor-pointer appearance-none rounded border border-stroke bg-surface checked:border-brand checked:bg-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+
+                            <span aria-hidden="true"
+                                class="pointer-events-none absolute top-1 left-2 hidden h-3 w-1.5 rotate-45 border-r-2 border-b-2 border-white peer-checked:block min-[112.5rem]:top-[5px] min-[112.5rem]:left-2.5"></span>
+                        </span>
+
+                        <p id="contact-terms-label">
+                            <label for="contact-terms" class="cursor-pointer">I agree with</label>
+                            <button type="button" class="cursor-pointer underline underline-offset-2">Terms of
+                                Use</button>
+                            and
+                            <button type="button" class="cursor-pointer underline underline-offset-2">Privacy
+                                Policy</button>
+                        </p>
+                    </div>
+
+                    <button type="button"
+                        class="inline-flex h-[52px] w-full shrink-0 cursor-pointer items-center justify-center rounded-md bg-brand px-5 font-medium text-white transition-colors hover:bg-brand/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:h-[53px] md:w-[191px] min-[112.5rem]:h-[63px] min-[112.5rem]:w-[249px] min-[112.5rem]:rounded-lg">
+                        Send Your Message
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="our-offices" aria-labelledby="offices-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <h2 id="offices-title"
+                class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                Discover Our Office Locations
+            </h2>
+
+            <p
+                class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:max-w-[1030px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1296px] min-[112.5rem]:text-lg">
+                Estatein is here to serve you across multiple locations. Whether you're looking to meet our team<span
+                    class="md:hidden">.</span><span class="hidden md:inline">, discuss real estate opportunities, or
+                    simply drop by for a chat, we have offices conveniently located to serve your needs. Explore the
+                    categories below to find the Estatein office nearest to you</span>
+            </p>
+
+            <div role="group" aria-label="Office categories"
+                class="mt-[30px] grid grid-cols-3 gap-2.5 rounded-xl bg-surface p-2.5 text-sm leading-[1.5] font-medium md:mt-[60px] md:w-[414px] min-[112.5rem]:mt-20 min-[112.5rem]:w-[516px] min-[112.5rem]:text-lg">
+
+                <button type="button" aria-pressed="true"
+                    class="min-w-0 cursor-pointer rounded-lg border border-stroke bg-page py-[13px] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:rounded-[10px] min-[112.5rem]:py-[17px]">
+                    All
+                </button>
+
+                <button type="button" aria-pressed="false"
+                    class="min-w-0 cursor-pointer rounded-lg border border-stroke py-[13px] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:rounded-[10px] min-[112.5rem]:py-[17px]">
+                    Regional
+                </button>
+
+                <button type="button" aria-pressed="false"
+                    class="min-w-0 cursor-pointer rounded-lg border border-stroke py-[13px] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:rounded-[10px] min-[112.5rem]:py-[17px]">
+                    International
+                </button>
+            </div>
+
+            <div
+                class="mt-[30px] grid gap-5 md:mt-10 md:grid-cols-2 min-[112.5rem]:mt-[50px] min-[112.5rem]:gap-[30px]">
+
+                <article
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:flex md:flex-col md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <p class="text-sm leading-[1.5] font-medium min-[112.5rem]:text-lg">
+                        Main Headquarters
+                    </p>
+
+                    <h3
+                        class="mt-1.5 text-xl leading-[1.5] font-semibold md:mt-2.5 md:text-2xl min-[112.5rem]:mt-3.5 min-[112.5rem]:text-[30px]">
+                        123 Estatein Plaza, City Center, Metropolis
+                    </h3>
+
+                    <p
+                        class="mt-2 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:flex-1 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Our main headquarters serve as the heart of Estatein. Located in the bustling city center, this
+                        is where our core team of experts operates, driving the excellence and innovation that define
+                        us.
+                    </p>
+
+                    <div
+                        class="mt-6 flex flex-wrap gap-2.5 text-sm leading-[1.5] font-medium md:mt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:text-lg">
+
+                        <a href="mailto:info@estatein.com"
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_email.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                            </span>
+                            info@estatein.com
+                        </a>
+
+                        <a href="tel:+11234567890"
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_phone.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                            </span>
+                            +1 (123) 456-7890
+                        </a>
+
+                        <span
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_location.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] brightness-0 invert min-[112.5rem]:scale-100">
+                            </span>
+                            Metropolis
+                        </span>
+                    </div>
+
+                    <button type="button"
+                        class="mt-6 inline-flex h-[49px] w-full cursor-pointer items-center justify-center rounded-lg bg-brand px-5 text-sm leading-[1.5] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:mt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:text-lg">
+                        Get Direction
+                    </button>
+                </article>
+
+                <article
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:flex md:flex-col md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <p class="text-sm leading-[1.5] font-medium min-[112.5rem]:text-lg">
+                        Regional Offices
+                    </p>
+
+                    <h3
+                        class="mt-1.5 text-xl leading-[1.5] font-semibold md:mt-2.5 md:text-2xl min-[112.5rem]:mt-3.5 min-[112.5rem]:text-[30px]">
+                        456 Urban Avenue, Downtown District, Metropolis
+                    </h3>
+
+                    <p
+                        class="mt-2 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:flex-1 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Estatein's presence extends to multiple regions, each with its own dynamic real estate
+                        landscape. Discover our regional offices, staffed by local experts who understand the nuances of
+                        their respective markets.
+                    </p>
+
+                    <div
+                        class="mt-6 flex flex-wrap gap-2.5 text-sm leading-[1.5] font-medium md:mt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:text-lg">
+
+                        <a href="mailto:info@estatein.com"
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_email.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                            </span>
+                            info@estatein.com
+                        </a>
+
+                        <a href="tel:+11236287890"
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_phone.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100">
+                            </span>
+                            +1 (123) 628-7890
+                        </a>
+
+                        <span
+                            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-stroke bg-surface px-3.5 whitespace-nowrap min-[112.5rem]:h-[54px] min-[112.5rem]:px-5">
+                            <span aria-hidden="true"
+                                class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                                <img src="./images/icon_location.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.833333] brightness-0 invert min-[112.5rem]:scale-100">
+                            </span>
+                            Metropolis
+                        </span>
+                    </div>
+
+                    <button type="button"
+                        class="mt-6 inline-flex h-[49px] w-full cursor-pointer items-center justify-center rounded-lg bg-brand px-5 text-sm leading-[1.5] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:mt-[30px] min-[112.5rem]:mt-10 min-[112.5rem]:h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:text-lg">
+                        Get Direction
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section aria-labelledby="estatein-world-title"
+            class="relative isolate mx-auto mt-20 w-[calc(100%-32px)] max-w-[1596px] overflow-hidden rounded-xl border border-stroke bg-surface p-[23px] md:mt-[120px] md:w-[calc(100%-64px)] md:p-[39px] xl:w-[calc(100%-160px)] xl:p-[59px] min-[112.5rem]:mt-[150px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:p-[79px]">
+
+            <img src="./images/group_vecto_estatein'sWorld.svg" alt="" aria-hidden="true"
+                class="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover object-left md:object-center">
+
+            <div class="grid grid-cols-4 gap-2.5 md:gap-5">
+
+                <img src="./images/office.png" alt="Estatein office workspace"
+                    class="col-span-2 h-[72px] w-full rounded-lg object-cover md:aspect-[709/236] md:h-auto min-[112.5rem]:rounded-[10px]">
+
+                <img src="./images/team1.png" alt="Estatein team members"
+                    class="col-span-2 h-[72px] w-full rounded-lg object-cover md:aspect-[709/236] md:h-auto min-[112.5rem]:rounded-[10px]">
+
+                <img src="./images/meeting.png" alt="Team meeting around a table"
+                    class="col-span-2 h-[72px] w-full rounded-lg object-cover md:aspect-[709/236] md:h-auto min-[112.5rem]:rounded-[10px]">
+
+                <img src="./images/team2.png" alt="Estatein staff with a male colleague in front"
+                    class="h-[72px] min-h-0 w-full rounded-lg object-cover md:h-full min-[112.5rem]:rounded-[10px]">
+
+                <img src="./images/team3.png" alt="Estatein staff with a female colleague in front"
+                    class="h-[72px] min-h-0 w-full rounded-lg object-cover md:h-full min-[112.5rem]:rounded-[10px]">
+
+                <div
+                    class="relative col-span-4 mt-5 min-w-0 pt-[30px] md:mt-0 md:self-center md:pt-[34px] lg:col-span-2 min-[112.5rem]:pt-10">
+
+                    <span aria-hidden="true"
+                        class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                        <img src="./images/3stars.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+                    </span>
+
+                    <h2 id="estatein-world-title"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Explore Estatein's World
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Step inside the world of Estatein, where professionalism meets warmth, and expertise meets
+                        passion. Our gallery offers a glimpse into our team and workspaces, inviting you to get to know
+                        us better.
+                    </p>
+                </div>
+
+                <img src="./images/conversation.png" alt="Two people shaking hands during a meeting"
+                    class="col-span-4 mt-2.5 h-[136px] w-full rounded-lg object-cover md:mt-0 md:aspect-[709/280] md:h-auto lg:col-span-2 min-[112.5rem]:rounded-[10px]">
+            </div>
+        </section>
+
+        <section aria-labelledby="journey-heading"
+            class="relative isolate mt-20 overflow-hidden border-y border-stroke md:mt-[120px] min-[112.5rem]:mt-[150px]">
+
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+
+                <span
+                    class="absolute top-0 left-0 flex h-[200px] w-[355px] -scale-y-100 items-center justify-center md:h-[246.4px] md:w-[436.8px] lg:top-auto lg:bottom-0 lg:h-[308px] lg:w-[546px] lg:scale-y-100">
+                    <img src="./images/filter_left.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.65] md:scale-[0.8] lg:scale-100" />
+                </span>
+
+                <span
+                    class="absolute right-0 bottom-0 flex h-[172.12px] w-[329.16px] items-center justify-center md:h-[264.8px] md:w-[506.4px] lg:h-[331px] lg:w-[633px]">
+                    <img src="./images/filter_right.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.52] md:scale-[0.8] lg:scale-100" />
+                </span>
+            </div>
+
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[30px] py-[50px] md:w-[calc(100%-64px)] md:py-[60px] lg:flex-row lg:items-center lg:justify-between lg:gap-[150px] xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[250px] min-[112.5rem]:py-[100px]">
+
+                <div class="min-w-0 flex-1">
+                    <h2 id="journey-heading"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Start Your Real Estate Journey Today
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Your dream property is just a click away. Whether you're looking for a new home,
+                        a strategic investment, or expert real estate advice, Estatein is here to assist
+                        you every step of the way. Take the first step towards your real estate goals
+                        and explore our available properties or get in touch with our team for
+                        personalized assistance.
+                    </p>
+                </div>
+
+                <a href="./properties.html"
+                    class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg bg-brand px-5 text-center text-sm leading-[1.5] font-medium lg:w-auto lg:shrink-0 min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-6 min-[112.5rem]:text-lg">
+                    Explore Properties
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-page">
+        <div
+            class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[50px] py-[50px] md:w-[calc(100%-64px)] md:py-20 lg:flex-row lg:items-start lg:justify-between lg:gap-12 xl:w-[calc(100%-160px)] xl:gap-20 min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[150px] min-[112.5rem]:py-[100px]">
+
+            <div
+                class="w-full md:max-w-[423px] lg:w-[240px] lg:max-w-none lg:shrink-0 xl:w-[305px] min-[112.5rem]:w-[423px]">
+
+                <a href="./index.html" aria-label="Estatein home" class="inline-block align-top">
+                    <span
+                        class="flex h-[34px] w-[113.333px] items-center justify-center min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                        <img src="./images/Logo.svg" alt="Estatein"
+                            class="max-w-none shrink-0 scale-[0.708333] min-[112.5rem]:scale-100" />
+                    </span>
+                </a>
+
+                <div role="group" aria-label="Email subscription"
+                    class="mt-[30px] flex min-h-[52px] items-center gap-1.5 rounded-lg border border-stroke bg-page px-5 focus-within:border-brand min-[112.5rem]:min-h-[66px] min-[112.5rem]:gap-2.5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-6">
+
+                    <span aria-hidden="true"
+                        class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                        <img src="./images/icon_mail.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100" />
+                    </span>
+
+                    <label for="footer-email" class="sr-only">
+                        Your email address
+                    </label>
+
+                    <input id="footer-email" name="email" type="email" autocomplete="email"
+                        placeholder="Enter Your Email"
+                        class="min-w-0 flex-1 bg-transparent text-sm leading-[1.5] text-white placeholder:text-muted focus:outline-none min-[112.5rem]:text-lg" />
+
+                    <button type="button" aria-label="Subscribe by email"
+                        class="flex size-6 shrink-0 cursor-pointer items-center justify-center rounded min-[112.5rem]:size-[30px]">
+                        <img src="./images/icon_send.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.8] min-[112.5rem]:scale-100" />
+                    </button>
+                </div>
+            </div>
+
+            <nav aria-label="Footer navigation"
+                class="grid min-w-0 grid-cols-2 text-sm leading-[1.5] font-medium md:text-base md:leading-6 lg:flex lg:max-w-[978px] lg:flex-1 lg:justify-between lg:gap-6 min-[112.5rem]:text-lg">
+
+                <div class="flex min-w-0 flex-col gap-5 lg:contents">
+
+                    <div class="min-w-0 border-r border-stroke pr-5 lg:contents">
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-1 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./index.html">Home</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./index.html#hero-title">Hero Section</a></li>
+                                <li><a href="./index.html#home-features">Features</a></li>
+                                <li><a href="./index.html#featured-properties">Properties</a></li>
+                                <li><a href="./index.html#testimonials">Testimonials</a></li>
+                                <li><a href="./index.html#faqs">FAQ's</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex min-w-0 flex-col gap-5 border-r border-stroke pr-5 lg:contents">
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-3 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./properties.html">Properties</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./properties.html#portfolio">Portfolio</a></li>
+                                <li><a href="./properties.html#categories">Categories</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-5 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./contact.html">Contact Us</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./contact.html#contact-form">Contact Form</a></li>
+                                <li><a href="./contact.html#our-offices">Our Offices</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex min-w-0 flex-col gap-5 pl-5 lg:contents">
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-2 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./about.html">About Us</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./about.html#our-story">Our Story</a></li>
+                            <li><a href="./about.html#our-works">Our Works</a></li>
+                            <li><a href="./about.html#how-it-works">How It Works</a></li>
+                            <li><a href="./about.html#our-team">Our Team</a></li>
+                            <li><a href="./about.html#our-clients">Our Clients</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-4 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./services.html">Services</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./services.html#valuation-mastery">Valuation Mastery</a></li>
+                            <li><a href="./services.html#strategic-marketing">Strategic Marketing</a></li>
+                            <li><a href="./services.html#negotiation-wizardry">Negotiation Wizardry</a></li>
+                            <li><a href="./services.html#closing-success">Closing Success</a></li>
+                            <li><a href="./services.html#property-management">Property Management</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="bg-surface">
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col items-center gap-5 py-5 text-sm leading-[1.5] font-medium md:w-[calc(100%-64px)] md:flex-row md:justify-between md:py-4 xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:text-lg">
+
+                <div
+                    class="order-2 flex flex-col items-center gap-2.5 text-center md:order-1 md:flex-row md:gap-5 min-[112.5rem]:gap-[38px]">
+                    <p>&copy;2023 Estatein. All Rights Reserved.</p>
+
+                    <button type="button" class="cursor-pointer">
+                        Terms &amp; Conditions
+                    </button>
+                </div>
+
+                <nav aria-label="Social media"
+                    class="relative order-1 grid h-[72px] w-[238px] shrink-0 grid-cols-4 gap-2.5 py-2.5 md:order-2">
+
+                    <img src="./images/Social Icon.svg" alt=""
+                        class="pointer-events-none absolute inset-0 max-w-none" />
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

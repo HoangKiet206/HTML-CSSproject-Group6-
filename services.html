@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Urbanist", sans-serif;
+            --color-page: #141414;
+            --color-surface: #1a1a1a;
+            --color-stroke: #262626;
+            --color-muted: #999999;
+            --color-brand: #703bf7;
+        }
+    </style>
+    <title>Estatein | Services</title>
+</head>
+
+<body class="min-h-screen bg-page font-sans text-white">
+    <header class="bg-surface">
+        <div
+            class="relative isolate overflow-hidden border-b border-stroke px-4 pt-10 pr-14 pb-[19px] md:flex md:h-[49px] md:items-center md:justify-center md:px-16 md:py-0 min-[112.5rem]:h-[63px]">
+            <picture class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+                <source media="(min-width: 1800px)" srcset="./images/banner-desktop.png" />
+                <source media="(min-width: 768px)" srcset="./images/banner.png" />
+                <img src="./images/banner-mobile.png" alt="" class="h-full w-full object-cover" />
+            </picture>
+
+            <p class="text-xs leading-[1.5] font-medium md:text-center md:text-sm min-[112.5rem]:text-lg">
+                ✨Discover Your Dream Property with Estatein
+
+                <a href="./properties.html" class="ml-1 underline underline-offset-2">
+                    Learn More
+                </a>
+            </p>
+
+            <button type="button" aria-label="Close announcement"
+                class="absolute top-9 right-4 flex size-[26px] cursor-pointer items-center justify-center rounded-full bg-white/10 p-1 md:top-1/2 md:right-8 md:-translate-y-1/2 min-[112.5rem]:size-8">
+                <img src="./images/close.svg" alt="" class="min-[112.5rem]:scale-[1.333333]" />
+            </button>
+        </div>
+
+        <div
+            class="mx-auto grid h-[68px] max-w-[1920px] grid-cols-[1fr_auto] items-center border-b border-[#211e2f] px-4 md:h-[77px] md:border-stroke md:px-8 lg:grid-cols-[1fr_auto_1fr] xl:px-20 min-[112.5rem]:h-[99px] min-[112.5rem]:px-[162px]">
+            <a href="./index.html" aria-label="Estatein home" class="justify-self-start">
+                <span
+                    class="flex h-7 w-[93.333px] items-center justify-center md:h-[34px] md:w-[113.333px] min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                    <img src="./images/Logo.svg" alt="Estatein"
+                        class="max-w-none shrink-0 scale-[0.583333] md:scale-[0.708333] min-[112.5rem]:scale-100" />
+                </span>
+            </a>
+
+            <nav aria-label="Main navigation" class="hidden lg:block">
+                <ul
+                    class="flex items-center gap-6 text-sm leading-[1.5] font-medium min-[112.5rem]:gap-[30px] min-[112.5rem]:text-lg">
+                    <li>
+                        <a href="./index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="./properties.html">Properties</a>
+                    </li>
+
+                    <li>
+                        <a href="./services.html" aria-current="page"
+                            class="block rounded-lg border border-stroke bg-page px-[19px] py-[11px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[13px]">
+                            Services
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <a href="./contact.html"
+                class="hidden justify-self-end rounded-lg border border-stroke bg-page px-[19px] py-[13px] text-sm leading-[1.5] font-medium lg:block min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[15px] min-[112.5rem]:text-lg">
+                Contact Us
+            </a>
+
+            <details class="group relative justify-self-end lg:hidden">
+                <summary aria-label="Navigation menu"
+                    class="grid size-7 cursor-pointer list-none place-items-center [&::-webkit-details-marker]:hidden">
+                    <img src="./images/menu.svg" alt="" class="group-open:hidden" />
+                    <img src="./images/close.svg" alt="" class="hidden group-open:block" />
+                </summary>
+
+                <nav aria-label="Mobile navigation"
+                    class="absolute top-[calc(100%+20px)] right-0 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-stroke bg-surface p-3 shadow-xl">
+                    <ul class="flex flex-col gap-1 text-sm font-medium">
+                        <li>
+                            <a href="./index.html" class="block rounded-lg px-4 py-3">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./about.html" class="block rounded-lg px-4 py-3">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./properties.html" class="block rounded-lg px-4 py-3">
+                                Properties
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./services.html" aria-current="page" class="block rounded-lg bg-page px-4 py-3">
+                                Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="./contact.html" class="block rounded-lg px-4 py-3">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section aria-labelledby="services-hero-title"
+            class="border-b border-stroke bg-[linear-gradient(95.93deg,#262626_-26.82%,transparent_40.46%)] md:bg-[linear-gradient(110deg,#262626_-26.82%,transparent_40.46%)] min-[112.5rem]:bg-[linear-gradient(113deg,#262626_-26.82%,transparent_40.46%)]">
+
+            <div
+                class="mx-auto w-[calc(100%-32px)] max-w-[1596px] py-[50px] md:w-[calc(100%-64px)] md:py-[100px] xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-[150px]">
+
+                <h1 id="services-hero-title"
+                    class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                    Elevate Your Real Estate Experience
+                </h1>
+
+                <p
+                    class="mt-2.5 text-sm leading-[1.5] text-muted md:max-w-[1150px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1358px] min-[112.5rem]:text-lg">
+                    Welcome to Estatein, where your real estate aspirations meet expert
+                    guidance. Explore our comprehensive range of services, each designed
+                    to cater to your unique needs and dreams.
+                </p>
+            </div>
+        </section>
+
+        <nav aria-label="Real estate services"
+            class="mx-auto grid max-w-[1920px] grid-cols-2 gap-2.5 border border-stroke p-[9px] text-center text-sm leading-[1.5] font-medium shadow-[0_0_0_4px_#191919] md:text-base lg:grid-cols-4 min-[112.5rem]:gap-5 min-[112.5rem]:p-[19px] min-[112.5rem]:text-xl min-[112.5rem]:shadow-[0_0_0_10px_#191919]">
+
+            <a href="./properties.html"
+                class="relative flex flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_dreamhome.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <p>Find Your Dream Home</p>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <a href="#property-selling"
+                class="relative flex flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_value.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <p>Unlock Property Value</p>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <a href="#property-management"
+                class="relative flex flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_management.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <p>Effortless Property Management</p>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+
+            <a href="#property-investments"
+                class="relative flex flex-col items-center justify-center gap-3.5 rounded-[10px] border border-stroke bg-surface px-3.5 py-[19px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:min-h-40 md:gap-4 md:px-[19px] md:py-[29px] min-[112.5rem]:min-h-[212px] min-[112.5rem]:gap-5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-[39px] min-[112.5rem]:py-[39px]">
+
+                <span aria-hidden="true"
+                    class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                    <img src="./images/icon_investment.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                </span>
+
+                <p>Smart Investments, Informed Decisions</p>
+
+                <span aria-hidden="true"
+                    class="absolute top-3.5 right-3.5 flex size-[26px] items-center justify-center min-[112.5rem]:top-5 min-[112.5rem]:right-5 min-[112.5rem]:size-[34px]">
+                    <img src="./images/arrowup.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.764706] min-[112.5rem]:scale-100">
+                </span>
+            </a>
+        </nav>
+
+        <section id="property-selling" aria-labelledby="selling-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <h2 id="selling-title"
+                class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                Unlock Property Value
+            </h2>
+
+            <p
+                class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:max-w-[1030px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1296px] min-[112.5rem]:text-lg">
+                Selling your property should be a rewarding experience, and at Estatein, we make sure it is.
+                <span class="hidden md:inline"> Our Property Selling Service is designed to maximize the value of your
+                    property, ensuring you get the best deal possible. Explore the categories below to see how we can
+                    help you at every step of your selling journey</span>
+            </p>
+
+            <div
+                class="mt-10 grid gap-5 md:mt-[60px] md:grid-cols-2 xl:grid-cols-3 min-[112.5rem]:mt-20 min-[112.5rem]:gap-[30px]">
+
+                <article id="valuation-mastery"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_mastery.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Valuation Mastery
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Discover the true worth of your property with our expert valuation services.
+                    </p>
+                </article>
+
+                <article id="strategic-marketing"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_marketing.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Strategic Marketing
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Selling a property requires more than just a listing; it demands a strategic marketing
+                        <span class="hidden min-[112.5rem]:inline"> approach</span>.
+                    </p>
+                </article>
+
+                <article id="negotiation-wizardry"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_wizardry.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Negotiation Wizardry
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Negotiating the best deal is an art, and our negotiation experts are masters of it.
+                    </p>
+                </article>
+
+                <article id="closing-success"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_success.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Closing Success
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        A successful sale is not complete until the closing. We guide you through the intricate closing
+                        process.
+                    </p>
+                </article>
+
+                <article aria-labelledby="selling-callout-title"
+                    class="relative isolate flex min-w-0 flex-col justify-center overflow-hidden rounded-[10px] border border-stroke bg-surface p-[23px] md:col-span-2 md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <img src="./images/group_vector.svg" alt="" aria-hidden="true"
+                        class="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover">
+
+                    <div
+                        class="grid items-center gap-5 md:grid-cols-[minmax(0,1fr)_auto] min-[112.5rem]:gap-x-[30px] min-[112.5rem]:gap-y-[30px]">
+
+                        <h3 id="selling-callout-title"
+                            class="text-xl leading-[1.5] font-semibold md:text-2xl min-[112.5rem]:text-[30px]">
+                            Unlock the Value of Your Property Today
+                        </h3>
+
+                        <button type="button"
+                            class="cursor-pointer rounded-lg border border-stroke bg-page px-[19px] py-[13px] text-sm leading-[1.5] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                            Learn More
+                        </button>
+
+                        <p
+                            class="text-sm leading-[1.5] font-medium text-muted md:col-span-2 md:text-base min-[112.5rem]:text-lg">
+                            Ready to unlock the true value of your property? Explore our Property Selling Service
+                            categories and let us help you achieve the best deal possible for your valuable asset.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="property-management" aria-labelledby="management-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <h2 id="management-title"
+                class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                Effortless Property Management
+            </h2>
+
+            <p
+                class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:max-w-[1030px] md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:max-w-[1296px] min-[112.5rem]:text-lg">
+                Owning a property should be a pleasure, not a hassle. Estatein's Property Management Service takes the
+                stress out of property ownership<span class="md:hidden">.</span>
+                <span class="hidden md:inline">, offering comprehensive solutions tailored to your needs. Explore the
+                    categories below to see how we
+                    can make property management effortless for you</span>
+            </p>
+
+            <div
+                class="mt-10 grid gap-5 md:mt-[60px] md:grid-cols-2 xl:grid-cols-3 min-[112.5rem]:mt-20 min-[112.5rem]:gap-[30px]">
+
+                <article id="tenant-harmony"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_tenant.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Tenant Harmony
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Our Tenant Management services ensure that your tenants have a smooth and reducing vacancies.
+                    </p>
+                </article>
+
+                <article id="maintenance-ease"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_ease.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Maintenance Ease
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Say goodbye to property maintenance headaches. We handle all aspects of property upkeep.
+                    </p>
+                </article>
+
+                <article id="financial-peace-of-mind"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_financial.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Financial Peace of Mind
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Managing property finances can be complex. Our financial experts take care of rent collection
+                    </p>
+                </article>
+
+                <article id="legal-guardian"
+                    class="min-w-0 rounded-[10px] border border-stroke p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                        <span aria-hidden="true"
+                            class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                            <img src="./images/icon_investment.svg" alt=""
+                                class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                        </span>
+
+                        <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Legal Guardian
+                        </h3>
+                    </div>
+
+                    <p
+                        class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                        Stay compliant with property laws and regulations effortlessly.
+                    </p>
+                </article>
+
+                <article aria-labelledby="management-callout-title"
+                    class="relative isolate flex min-w-0 flex-col justify-center overflow-hidden rounded-[10px] border border-stroke bg-surface p-[23px] md:col-span-2 md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                    <img src="./images/group_vector.svg" alt="" aria-hidden="true"
+                        class="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover">
+
+                    <div
+                        class="grid items-center gap-5 md:grid-cols-[minmax(0,1fr)_auto] min-[112.5rem]:gap-x-[30px] min-[112.5rem]:gap-y-[30px]">
+
+                        <h3 id="management-callout-title"
+                            class="text-xl leading-[1.5] font-semibold md:text-2xl min-[112.5rem]:text-[30px]">
+                            Experience Effortless Property Management
+                        </h3>
+
+                        <button type="button"
+                            class="cursor-pointer rounded-lg border border-stroke bg-page px-[19px] py-[13px] text-sm leading-[1.5] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                            Learn More
+                        </button>
+
+                        <p
+                            class="text-sm leading-[1.5] font-medium text-muted md:col-span-2 md:text-base min-[112.5rem]:text-lg">
+                            Ready to experience hassle-free property management? Explore our Property Management Service
+                            categories and let us handle the complexities while you enjoy the benefits of property
+                            ownership.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="property-investments" aria-labelledby="investments-title"
+            class="relative mx-auto mt-[50px] w-[calc(100%-32px)] max-w-[1596px] pt-[30px] md:mt-[86px] md:w-[calc(100%-64px)] md:pt-[34px] xl:w-[calc(100%-160px)] min-[112.5rem]:mt-[110px] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:pt-10">
+
+            <span aria-hidden="true"
+                class="absolute top-0 -left-2 flex h-5 w-[46px] items-center justify-center md:-left-4 md:h-6 md:w-[55.2px] min-[112.5rem]:-left-5 min-[112.5rem]:h-[30px] min-[112.5rem]:w-[69px]">
+                <img src="./images/3stars.svg" alt=""
+                    class="max-w-none shrink-0 scale-[0.666667] md:scale-[0.8] min-[112.5rem]:scale-100">
+            </span>
+
+            <div
+                class="grid gap-[50px] md:gap-[60px] xl:grid-cols-[413px_minmax(0,1fr)] xl:gap-[50px] min-[112.5rem]:grid-cols-[519px_minmax(0,1fr)] min-[112.5rem]:gap-[60px]">
+
+                <div class="min-w-0">
+                    <h2 id="investments-title"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Smart Investments, Informed Decisions
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] font-medium text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Building a real estate portfolio requires a strategic approach.
+                        <span class="hidden md:inline">
+                            Estatein's Investment Advisory Service empowers you to make smart investments and informed
+                            decisions</span>
+                    </p>
+
+                    <article aria-labelledby="investment-callout-title"
+                        class="relative isolate mt-[30px] overflow-hidden rounded-[10px] border border-stroke bg-surface p-[23px] md:mt-10 md:p-[39px] min-[112.5rem]:mt-[50px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                        <picture aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+                            <source media="(min-width: 1800px)" srcset="./images/group_vector_invest.svg">
+                            <img src="./images/group_vector.svg" alt="" class="h-full w-full object-cover">
+                        </picture>
+
+                        <h3 id="investment-callout-title"
+                            class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                            Unlock Your Investment Potential
+                        </h3>
+
+                        <p
+                            class="mt-5 text-sm leading-[1.5] font-medium md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                            Explore our Property Management Service categories and let us handle the complexities while
+                            you enjoy the benefits of property ownership.
+                        </p>
+
+                        <button type="button"
+                            class="mt-5 w-full cursor-pointer rounded-lg border border-stroke bg-page px-[19px] py-[13px] text-sm leading-[1.5] font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand min-[112.5rem]:mt-[30px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-[23px] min-[112.5rem]:py-[17px] min-[112.5rem]:text-lg">
+                            Learn More
+                        </button>
+                    </article>
+                </div>
+
+                <div class="grid min-w-0 gap-2.5 self-start rounded-xl bg-surface p-2.5 md:grid-cols-2 xl:mt-2.5">
+
+                    <article
+                        class="min-w-0 rounded-[10px] border border-stroke bg-page p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                            <span aria-hidden="true"
+                                class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                                <img src="./images/icon_mastery.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                            </span>
+
+                            <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                                Market Insight
+                            </h3>
+                        </div>
+
+                        <p
+                            class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                            Stay ahead of market trends with our expert Market Analysis. We provide in-depth insights
+                            into real estate market conditions
+                        </p>
+                    </article>
+
+                    <article
+                        class="min-w-0 rounded-[10px] border border-stroke bg-page p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                            <span aria-hidden="true"
+                                class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                                <img src="./images/icon_roi.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                            </span>
+
+                            <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                                ROI Assessment
+                            </h3>
+                        </div>
+
+                        <p
+                            class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                            Make investment decisions with confidence. Our ROI Assessment services evaluate the
+                            potential returns on your investments
+                        </p>
+                    </article>
+
+                    <article
+                        class="min-w-0 rounded-[10px] border border-stroke bg-page p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                            <span aria-hidden="true"
+                                class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                                <img src="./images/icon_strategy.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                            </span>
+
+                            <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                                Customized Strategies
+                            </h3>
+                        </div>
+
+                        <p
+                            class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                            Every investor is unique, and so are their goals. We develop Customized Investment
+                            Strategies tailored to your specific needs
+                        </p>
+                    </article>
+
+                    <article
+                        class="min-w-0 rounded-[10px] border border-stroke bg-page p-[23px] md:p-[39px] min-[112.5rem]:rounded-xl min-[112.5rem]:p-[49px]">
+
+                        <div class="flex items-center gap-2.5 md:gap-4 min-[112.5rem]:gap-5">
+                            <span aria-hidden="true"
+                                class="flex size-12 shrink-0 items-center justify-center md:size-[60px] min-[112.5rem]:size-[82px]">
+                                <img src="./images/icon_investment.svg" alt=""
+                                    class="max-w-none shrink-0 scale-[0.585366] md:scale-[0.731707] min-[112.5rem]:scale-100">
+                            </span>
+
+                            <h3 class="text-lg leading-[1.5] font-semibold md:text-xl min-[112.5rem]:text-2xl">
+                                Diversification Mastery
+                            </h3>
+                        </div>
+
+                        <p
+                            class="mt-4 text-sm leading-[1.5] font-medium text-muted md:mt-5 md:text-base min-[112.5rem]:mt-[30px] min-[112.5rem]:text-lg">
+                            Diversify your real estate portfolio effectively. Our experts guide you in spreading your
+                            investments across various property types and locations
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="journey-heading"
+            class="relative isolate mt-20 overflow-hidden border-y border-stroke md:mt-[90px] min-[112.5rem]:mt-[100px]">
+
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+
+                <span
+                    class="absolute top-0 left-0 flex h-[200px] w-[355px] -scale-y-100 items-center justify-center md:h-[246.4px] md:w-[436.8px] lg:top-auto lg:bottom-0 lg:h-[308px] lg:w-[546px] lg:scale-y-100">
+                    <img src="./images/filter_left.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.65] md:scale-[0.8] lg:scale-100" />
+                </span>
+
+                <span
+                    class="absolute right-0 bottom-0 flex h-[172.12px] w-[329.16px] items-center justify-center md:h-[264.8px] md:w-[506.4px] lg:h-[331px] lg:w-[633px]">
+                    <img src="./images/filter_right.svg" alt=""
+                        class="max-w-none shrink-0 scale-[0.52] md:scale-[0.8] lg:scale-100" />
+                </span>
+            </div>
+
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[30px] py-[50px] md:w-[calc(100%-64px)] md:py-[60px] lg:flex-row lg:items-center lg:justify-between lg:gap-[150px] xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[250px] min-[112.5rem]:py-[100px]">
+
+                <div class="min-w-0 flex-1">
+                    <h2 id="journey-heading"
+                        class="text-[28px] leading-[1.5] font-semibold md:text-[38px] min-[112.5rem]:text-[48px]">
+                        Start Your Real Estate Journey Today
+                    </h2>
+
+                    <p
+                        class="mt-1.5 text-sm leading-[1.5] text-muted md:mt-2.5 md:text-base min-[112.5rem]:mt-3.5 min-[112.5rem]:text-lg">
+                        Your dream property is just a click away. Whether you're looking for a new home,
+                        a strategic investment, or expert real estate advice, Estatein is here to assist
+                        you every step of the way. Take the first step towards your real estate goals
+                        and explore our available properties or get in touch with our team for
+                        personalized assistance.
+                    </p>
+                </div>
+
+                <a href="./properties.html"
+                    class="inline-flex min-h-[49px] w-full items-center justify-center rounded-lg bg-brand px-5 text-center text-sm leading-[1.5] font-medium lg:w-auto lg:shrink-0 min-[112.5rem]:min-h-[63px] min-[112.5rem]:rounded-[10px] min-[112.5rem]:px-6 min-[112.5rem]:text-lg">
+                    Explore Properties
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-page">
+        <div
+            class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col gap-[50px] py-[50px] md:w-[calc(100%-64px)] md:py-20 lg:flex-row lg:items-start lg:justify-between lg:gap-12 xl:w-[calc(100%-160px)] xl:gap-20 min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:gap-[150px] min-[112.5rem]:py-[100px]">
+
+            <div
+                class="w-full md:max-w-[423px] lg:w-[240px] lg:max-w-none lg:shrink-0 xl:w-[305px] min-[112.5rem]:w-[423px]">
+
+                <a href="./index.html" aria-label="Estatein home" class="inline-block align-top">
+                    <span
+                        class="flex h-[34px] w-[113.333px] items-center justify-center min-[112.5rem]:h-12 min-[112.5rem]:w-40">
+                        <img src="./images/Logo.svg" alt="Estatein"
+                            class="max-w-none shrink-0 scale-[0.708333] min-[112.5rem]:scale-100" />
+                    </span>
+                </a>
+
+                <div role="group" aria-label="Email subscription"
+                    class="mt-[30px] flex min-h-[52px] items-center gap-1.5 rounded-lg border border-stroke bg-page px-5 focus-within:border-brand min-[112.5rem]:min-h-[66px] min-[112.5rem]:gap-2.5 min-[112.5rem]:rounded-xl min-[112.5rem]:px-6">
+
+                    <span aria-hidden="true"
+                        class="flex size-5 shrink-0 items-center justify-center min-[112.5rem]:size-6">
+                        <img src="./images/icon_mail.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.833333] min-[112.5rem]:scale-100" />
+                    </span>
+
+                    <label for="footer-email" class="sr-only">
+                        Your email address
+                    </label>
+
+                    <input id="footer-email" name="email" type="email" autocomplete="email"
+                        placeholder="Enter Your Email"
+                        class="min-w-0 flex-1 bg-transparent text-sm leading-[1.5] text-white placeholder:text-muted focus:outline-none min-[112.5rem]:text-lg" />
+
+                    <button type="button" aria-label="Subscribe by email"
+                        class="flex size-6 shrink-0 cursor-pointer items-center justify-center rounded min-[112.5rem]:size-[30px]">
+                        <img src="./images/icon_send.svg" alt=""
+                            class="max-w-none shrink-0 scale-[0.8] min-[112.5rem]:scale-100" />
+                    </button>
+                </div>
+            </div>
+
+            <nav aria-label="Footer navigation"
+                class="grid min-w-0 grid-cols-2 text-sm leading-[1.5] font-medium md:text-base md:leading-6 lg:flex lg:max-w-[978px] lg:flex-1 lg:justify-between lg:gap-6 min-[112.5rem]:text-lg">
+
+                <div class="flex min-w-0 flex-col gap-5 lg:contents">
+
+                    <div class="min-w-0 border-r border-stroke pr-5 lg:contents">
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-1 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./index.html">Home</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./index.html#hero-title">Hero Section</a></li>
+                                <li><a href="./index.html#home-features">Features</a></li>
+                                <li><a href="./index.html#featured-properties">Properties</a></li>
+                                <li><a href="./index.html#testimonials">Testimonials</a></li>
+                                <li><a href="./index.html#faqs">FAQ's</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex min-w-0 flex-col gap-5 border-r border-stroke pr-5 lg:contents">
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-3 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./properties.html">Properties</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./properties.html#portfolio">Portfolio</a></li>
+                                <li><a href="./properties.html#categories">Categories</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="min-w-0 border-b border-stroke pb-5 lg:order-5 lg:border-0 lg:pb-0">
+                            <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                                <a href="./contact.html">Contact Us</a>
+                            </h3>
+
+                            <ul
+                                class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                                <li><a href="./contact.html#contact-form">Contact Form</a></li>
+                                <li><a href="./contact.html#our-offices">Our Offices</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex min-w-0 flex-col gap-5 pl-5 lg:contents">
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-2 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./about.html">About Us</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./about.html#our-story">Our Story</a></li>
+                            <li><a href="./about.html#our-works">Our Works</a></li>
+                            <li><a href="./about.html#how-it-works">How It Works</a></li>
+                            <li><a href="./about.html#our-team">Our Team</a></li>
+                            <li><a href="./about.html#our-clients">Our Clients</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="min-w-0 border-b border-stroke pb-5 lg:order-4 lg:border-0 lg:pb-0">
+                        <h3 class="text-base leading-6 text-muted md:text-lg min-[112.5rem]:text-xl">
+                            <a href="./services.html">Services</a>
+                        </h3>
+
+                        <ul
+                            class="mt-4 flex flex-col gap-3 md:mt-6 md:gap-4 min-[112.5rem]:mt-[30px] min-[112.5rem]:gap-5">
+                            <li><a href="./services.html#valuation-mastery">Valuation Mastery</a></li>
+                            <li><a href="./services.html#strategic-marketing">Strategic Marketing</a></li>
+                            <li><a href="./services.html#negotiation-wizardry">Negotiation Wizardry</a></li>
+                            <li><a href="./services.html#closing-success">Closing Success</a></li>
+                            <li><a href="./services.html#property-management">Property Management</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="bg-surface">
+            <div
+                class="mx-auto flex w-[calc(100%-32px)] max-w-[1596px] flex-col items-center gap-5 py-5 text-sm leading-[1.5] font-medium md:w-[calc(100%-64px)] md:flex-row md:justify-between md:py-4 xl:w-[calc(100%-160px)] min-[112.5rem]:w-[calc(100%-324px)] min-[112.5rem]:text-lg">
+
+                <div
+                    class="order-2 flex flex-col items-center gap-2.5 text-center md:order-1 md:flex-row md:gap-5 min-[112.5rem]:gap-[38px]">
+                    <p>&copy;2023 Estatein. All Rights Reserved.</p>
+
+                    <button type="button" class="cursor-pointer">
+                        Terms &amp; Conditions
+                    </button>
+                </div>
+
+                <nav aria-label="Social media"
+                    class="relative order-1 grid h-[72px] w-[238px] shrink-0 grid-cols-4 gap-2.5 py-2.5 md:order-2">
+
+                    <img src="./images/Social Icon.svg" alt=""
+                        class="pointer-events-none absolute inset-0 max-w-none" />
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+                        class="relative block size-[52px] rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
